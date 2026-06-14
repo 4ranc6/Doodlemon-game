@@ -243,6 +243,8 @@
   </div>
 </div>
 
+<p style="font-family:'Press Start 2P',monospace;font-size:10px;color:#FFD700;text-shadow:1px 1px 0 #e63946;margin-top:22px;letter-spacing:2px;font-weight:900;">MADE BY LANCE</p>
+
 <script>
   // 40 classic Pokémon (Gen 1 & 2)
   const POOL = [
@@ -389,7 +391,7 @@
     const stars = '⭐'.repeat(Math.ceil(score / 2));
     const ranks = ['Keep training, trainer!','Not bad! Keep it up!','Solid effort!','Great job!','You\'re a Pokémon Master!'];
     const rank = ranks[Math.floor(score / 2)];
-    const text = `🎮 Who's That Pokémon?\n\nI scored ${score}/10! ${stars}\n"${rank}"\n\nCan you beat me? #WhosThatPokemon #Pokemon`;
+    const text = `🎮 Who's That Pokémon?\n\nI scored ${score}/10! ${stars}\n"${rank}"\n\nCan you beat me? @doodlemon151\n#WhosThatPokemon #Pokemon`;
     window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(text), '_blank');
   }
 
